@@ -1,0 +1,1 @@
+Pour visualiser et exécuter les schémas Textable, il faut installer Orange Canvas et l'extension Orange Textable, cf. [http://orange-textable.readthedocs.org/en/latest/installation.html](http://orange-textable.readthedocs.org/en/latest/installation.html)
