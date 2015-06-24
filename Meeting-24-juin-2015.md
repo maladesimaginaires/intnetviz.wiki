@@ -25,3 +25,4 @@ On fait un tour de table de comment on voit le projet. Et la suite de son dével
 * L'intérêt pédagogique : une pièce de théâtre peut être rébarbative pour un-e étudiant-e, est-ce que cette interface peut la rendre ludique ?
 * Outil scientifique mais ludique en même temps.
 * Moyen d'identifier des types de personnages, de mener une analyse au-delà de la visualisation ?
+* Isaac suggère une approche assez formidable (de mon opinion). En tant qu'écrivain, on peut se retrouver avec une réplique pivot, le centre d'une scène, et devoir construire ce qui va l'entourer. Ainsi, il s'agit de tester des scénarios possibles et d'observer les effets obtenus. À l'inverse, notre outil pourrait permettre d'isoler l'ensemble des répliques de deux personnages, pour voir si leurs échanges prennent toujours la même forme au cours de la pièce.
