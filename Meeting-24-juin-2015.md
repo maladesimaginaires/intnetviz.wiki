@@ -1,3 +1,5 @@
+Tout d'abord, quelques remarques faites en début de réunion.
+
 * Largeur des arêtes à prendre en compte.
 * Graphe final dès le départ ou en construction ? Est-ce vraiment nécessaire de visualiser les arêtes, ou un code de couleur sur les sommets suffirait ?
 * Initialisation du réseau au départ : faire un peu plus juste en D3.
