@@ -5,5 +5,6 @@ Pièces testées avec Textable mais qui n'ont pas été directement utilisables:
 * **Les Précieuses Ridicules** (_Molière_), raison: pièce en 1 seul Acte, non indiqué.
 * **Sganarelle** (_Molière_), raison: pièce en 1 seul Acte, non indiqué.
 * **Antigone** (_Sophocle_), raison: pas d'actes ni de scènes (toute la tragédie grecque).
+
 Pièces qui ont nécessité un nettoyage et sont désormais utilisables:
 * **Britannicus"" (_Racine_), Agrippine présente sous 2 orthographes différentes, problème d'accent de NERON/NÉRON.
