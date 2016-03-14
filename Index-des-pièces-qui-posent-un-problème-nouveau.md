@@ -6,6 +6,8 @@
 * **Sganarelle** (_Molière_), raison: pièce en 1 seul Acte, non indiqué.
 * **Antigone** (_Sophocle_), raison: pas d'actes ni de scènes (toute la tragédie grecque).
 * **Le Cid** (_Corneille_), raison: problème d'identification de 3 personnages: l'Infante (Donne Urraque), Léonor et le Page de l'Infante. Est-ce à cause de l'apostrophe de l'Infante?
+* **L'Impromptu de Versailles** (_Molière_), raison: "etc."
+* **Psyché** (_Molière_), raison: prologue et structure inhabituelle.
 
 ### Pièces qui ont nécessité un nettoyage et sont désormais utilisables:
 * **Britannicus** (_Racine_), Agrippine présente sous 2 orthographes différentes, problème d'accent de NERON/NÉRON.
