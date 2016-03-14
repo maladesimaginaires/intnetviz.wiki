@@ -8,7 +8,7 @@
 * **Le Cid** (_Corneille_), raison: problème d'identification de 3 personnages: l'Infante (Donne Urraque), Léonor et le Page de l'Infante. Est-ce à cause de l'apostrophe de l'Infante?
 * **L'Impromptu de Versailles** (_Molière_), raison: "etc."
 * **Psyché** (_Molière_), raison: prologue et structure inhabituelle.
-* **Andromaque (_Racine_), raison: problème inconnu lié au fichier texte (le fichier personnage s'exporte OK, avec correction nécessaire d'une occurrence d'"Aandromaque") qui ne contient que 3 répliques de l'Acte III.
+* **Andromaque** (_Racine_), raison: problème inconnu lié au fichier texte (le fichier personnage s'exporte OK, avec correction nécessaire d'une occurrence d'"Aandromaque") qui ne contient que 3 répliques de l'Acte III.
 
 ### Pièces qui ont nécessité un nettoyage et sont désormais utilisables:
 * **Britannicus** (_Racine_), Agrippine présente sous 2 orthographes différentes, problème d'accent de NERON/NÉRON.
