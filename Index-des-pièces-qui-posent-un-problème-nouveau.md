@@ -1,4 +1,4 @@
-Pièces testées avec Textable mais qui n'ont pas été directement utilisables:
+### Pièces testées avec Textable mais qui n'ont pas été directement utilisables:
 * **L'Eunuque** (_La Fontaine_), raison: certains personnages ne s'activent pas.
 * **Les Fourberies de Scapin** (_Molière_), raison: 1x "etc." dans la liste des personnages présents.
 * **Tartuffe** (_Molière_), raison: 2x "etc" dans liste de personnages, une scène nommée "Scène dernière"
@@ -6,5 +6,5 @@ Pièces testées avec Textable mais qui n'ont pas été directement utilisables:
 * **Sganarelle** (_Molière_), raison: pièce en 1 seul Acte, non indiqué.
 * **Antigone** (_Sophocle_), raison: pas d'actes ni de scènes (toute la tragédie grecque).
 
-Pièces qui ont nécessité un nettoyage et sont désormais utilisables:
+### Pièces qui ont nécessité un nettoyage et sont désormais utilisables:
 * **Britannicus"" (_Racine_), Agrippine présente sous 2 orthographes différentes, problème d'accent de NERON/NÉRON.
