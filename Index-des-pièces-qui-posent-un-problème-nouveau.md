@@ -7,4 +7,4 @@
 * **Antigone** (_Sophocle_), raison: pas d'actes ni de scènes (toute la tragédie grecque).
 
 ### Pièces qui ont nécessité un nettoyage et sont désormais utilisables:
-* **Britannicus"" (_Racine_), Agrippine présente sous 2 orthographes différentes, problème d'accent de NERON/NÉRON.
+* **Britannicus** (_Racine_), Agrippine présente sous 2 orthographes différentes, problème d'accent de NERON/NÉRON.
